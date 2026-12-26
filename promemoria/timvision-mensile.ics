@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Costalva//Aumenti//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:timvision-mensile-0@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20270225T080000Z
+DTEND:20270225T081500Z
+SUMMARY:Tra 3 giorni scade: uscire gratis da TIMVISION
+DESCRIPTION:TIMVISION\, mensile: da 1 a 3 € in più al mese. Puoi uscir
+ e senza penali fino al 28 febbraio. Se l’avviso che hai ricevuto dice 
+ un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Tra 3 giorni scade: uscire gratis da TIMVISION
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timvision-mensile-1@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20270228T080000Z
+DTEND:20270228T081500Z
+SUMMARY:Ultimo giorno per uscire gratis da TIMVISION
+DESCRIPTION:TIMVISION\, mensile: da 1 a 3 € in più al mese. Puoi uscir
+ e senza penali fino al 28 febbraio. Se l’avviso che hai ricevuto dice 
+ un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Ultimo giorno per uscire gratis da TIMVISION
+END:VALARM
+END:VEVENT
+END:VCALENDAR

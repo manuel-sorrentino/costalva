@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Costalva//Aumenti//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:windtre-casa-ottobre-0@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20261228T080000Z
+DTEND:20261228T081500Z
+SUMMARY:Tra 3 giorni scade: uscire gratis da WindTre
+DESCRIPTION:WindTre\, linea di casa: da 2 a 3 € in più al mese. Puoi u
+ scire senza penali fino al 31 dicembre. Se l’avviso che hai ricevuto d
+ ice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Tra 3 giorni scade: uscire gratis da WindTre
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:windtre-casa-ottobre-1@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20261231T080000Z
+DTEND:20261231T081500Z
+SUMMARY:Ultimo giorno per uscire gratis da WindTre
+DESCRIPTION:WindTre\, linea di casa: da 2 a 3 € in più al mese. Puoi u
+ scire senza penali fino al 31 dicembre. Se l’avviso che hai ricevuto d
+ ice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Ultimo giorno per uscire gratis da WindTre
+END:VALARM
+END:VEVENT
+END:VCALENDAR

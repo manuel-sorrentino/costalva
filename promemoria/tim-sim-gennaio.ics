@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Costalva//Aumenti//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tim-sim-gennaio-0@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20270211T080000Z
+DTEND:20270211T081500Z
+SUMMARY:Tra 3 giorni scade: uscire gratis da TIM
+DESCRIPTION:TIM\, SIM ricaricabile: da 1\,99 a 2\,99 € in più al mese.
+  Puoi uscire senza penali fino al 14 febbraio. Se l’avviso che hai ric
+ evuto dice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Tra 3 giorni scade: uscire gratis da TIM
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tim-sim-gennaio-1@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20270214T080000Z
+DTEND:20270214T081500Z
+SUMMARY:Ultimo giorno per uscire gratis da TIM
+DESCRIPTION:TIM\, SIM ricaricabile: da 1\,99 a 2\,99 € in più al mese.
+  Puoi uscire senza penali fino al 14 febbraio. Se l’avviso che hai ric
+ evuto dice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Ultimo giorno per uscire gratis da TIM
+END:VALARM
+END:VEVENT
+END:VCALENDAR

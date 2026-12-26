@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Costalva//Aumenti//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:telepass-viacard-0@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20270128T080000Z
+DTEND:20270128T081500Z
+SUMMARY:Tra 3 giorni scade: uscire gratis da Telepass
+DESCRIPTION:Telepass\, con Viacard: 1\,60 € + IVA per dispositivo in pi
+ ù al mese. Puoi uscire senza penali fino al 31 gennaio. Se l’avviso c
+ he hai ricevuto dice un’altra data\, conta quella. https://costalva.co
+ m
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Tra 3 giorni scade: uscire gratis da Telepass
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:telepass-viacard-1@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20270131T080000Z
+DTEND:20270131T081500Z
+SUMMARY:Ultimo giorno per uscire gratis da Telepass
+DESCRIPTION:Telepass\, con Viacard: 1\,60 € + IVA per dispositivo in pi
+ ù al mese. Puoi uscire senza penali fino al 31 gennaio. Se l’avviso c
+ he hai ricevuto dice un’altra data\, conta quella. https://costalva.co
+ m
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Ultimo giorno per uscire gratis da Telepass
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Costalva//Aumenti//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:timvision-rate-0@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20261228T080000Z
+DTEND:20261228T081500Z
+SUMMARY:Tra 3 giorni scade: uscire gratis da TIMVISION
+DESCRIPTION:TIMVISION\, annuale pagato a rate: 1 € in più al mese. Puo
+ i uscire senza penali fino al 31 dicembre. Se l’avviso che hai ricevut
+ o dice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Tra 3 giorni scade: uscire gratis da TIMVISION
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timvision-rate-1@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20261231T080000Z
+DTEND:20261231T081500Z
+SUMMARY:Ultimo giorno per uscire gratis da TIMVISION
+DESCRIPTION:TIMVISION\, annuale pagato a rate: 1 € in più al mese. Puo
+ i uscire senza penali fino al 31 dicembre. Se l’avviso che hai ricevut
+ o dice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Ultimo giorno per uscire gratis da TIMVISION
+END:VALARM
+END:VEVENT
+END:VCALENDAR

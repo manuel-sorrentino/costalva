@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Costalva//Aumenti//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sky-business-0@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20270215T080000Z
+DTEND:20270215T081500Z
+SUMMARY:Tra 3 giorni scade: uscire gratis da Sky Business
+DESCRIPTION:Sky Business\, abbonamento per bar: più caro dal 1° febbrai
+ o. Puoi uscire senza penali fino al 18 febbraio. Se l’avviso che hai r
+ icevuto dice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Tra 3 giorni scade: uscire gratis da Sky Business
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sky-business-1@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20270218T080000Z
+DTEND:20270218T081500Z
+SUMMARY:Ultimo giorno per uscire gratis da Sky Business
+DESCRIPTION:Sky Business\, abbonamento per bar: più caro dal 1° febbrai
+ o. Puoi uscire senza penali fino al 18 febbraio. Se l’avviso che hai r
+ icevuto dice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Ultimo giorno per uscire gratis da Sky Business
+END:VALARM
+END:VEVENT
+END:VCALENDAR

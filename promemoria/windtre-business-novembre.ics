@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Costalva//Aumenti//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:windtre-business-novembre-0@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20270129T080000Z
+DTEND:20270129T081500Z
+SUMMARY:Tra 3 giorni scade: uscire gratis da WindTre Business
+DESCRIPTION:WindTre Business\, linea fissa: da 3 a 5 € + IVA in più al
+  mese. Puoi uscire senza penali fino al 1° febbraio. Se l’avviso che 
+ hai ricevuto dice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Tra 3 giorni scade: uscire gratis da WindTre Business
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:windtre-business-novembre-1@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20270201T080000Z
+DTEND:20270201T081500Z
+SUMMARY:Ultimo giorno per uscire gratis da WindTre Business
+DESCRIPTION:WindTre Business\, linea fissa: da 3 a 5 € + IVA in più al
+  mese. Puoi uscire senza penali fino al 1° febbraio. Se l’avviso che 
+ hai ricevuto dice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Ultimo giorno per uscire gratis da WindTre Business
+END:VALARM
+END:VEVENT
+END:VCALENDAR

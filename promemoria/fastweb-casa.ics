@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Costalva//Aumenti//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fastweb-casa-0@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20261229T080000Z
+DTEND:20261229T081500Z
+SUMMARY:Tra 3 giorni scade: uscire gratis da Fastweb
+DESCRIPTION:Fastweb\, linea di casa: da 0\,98 a 3\,52 € in più al mese
+ . Puoi uscire senza penali fino al 1° gennaio. Se l’avviso che hai ri
+ cevuto dice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Tra 3 giorni scade: uscire gratis da Fastweb
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fastweb-casa-1@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20270101T080000Z
+DTEND:20270101T081500Z
+SUMMARY:Ultimo giorno per uscire gratis da Fastweb
+DESCRIPTION:Fastweb\, linea di casa: da 0\,98 a 3\,52 € in più al mese
+ . Puoi uscire senza penali fino al 1° gennaio. Se l’avviso che hai ri
+ cevuto dice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Ultimo giorno per uscire gratis da Fastweb
+END:VALARM
+END:VEVENT
+END:VCALENDAR

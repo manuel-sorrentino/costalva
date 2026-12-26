@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Costalva//Aumenti//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:windtre-partita-iva-0@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20270128T080000Z
+DTEND:20270128T081500Z
+SUMMARY:Tra 3 giorni scade: uscire gratis da WindTre
+DESCRIPTION:WindTre\, linea fissa con partita IVA: 3 € + IVA in più al
+  mese. Puoi uscire senza penali fino al 31 gennaio. Se l’avviso che ha
+ i ricevuto dice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Tra 3 giorni scade: uscire gratis da WindTre
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:windtre-partita-iva-1@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20270131T080000Z
+DTEND:20270131T081500Z
+SUMMARY:Ultimo giorno per uscire gratis da WindTre
+DESCRIPTION:WindTre\, linea fissa con partita IVA: 3 € + IVA in più al
+  mese. Puoi uscire senza penali fino al 31 gennaio. Se l’avviso che ha
+ i ricevuto dice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Ultimo giorno per uscire gratis da WindTre
+END:VALARM
+END:VEVENT
+END:VCALENDAR

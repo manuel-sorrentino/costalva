@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Costalva//Aumenti//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tim-casa-0@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20270228T080000Z
+DTEND:20270228T081500Z
+SUMMARY:Tra 3 giorni scade: uscire gratis da TIM
+DESCRIPTION:TIM\, linea di casa: da 2\,99 a 3\,99 € in più al mese. Pu
+ oi uscire senza penali fino al 3 marzo. Se l’avviso che hai ricevuto d
+ ice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Tra 3 giorni scade: uscire gratis da TIM
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tim-casa-1@costalva.com
+DTSTAMP:20261226T080000Z
+DTSTART:20270303T080000Z
+DTEND:20270303T081500Z
+SUMMARY:Ultimo giorno per uscire gratis da TIM
+DESCRIPTION:TIM\, linea di casa: da 2\,99 a 3\,99 € in più al mese. Pu
+ oi uscire senza penali fino al 3 marzo. Se l’avviso che hai ricevuto d
+ ice un’altra data\, conta quella. https://costalva.com
+URL:https://costalva.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Ultimo giorno per uscire gratis da TIM
+END:VALARM
+END:VEVENT
+END:VCALENDAR
