@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cosa stai per firmare | Costalva</title><meta name="robots" content="noindex"><meta name="description" content="La spiegazione del contratto, in parole semplici."><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="esci/esci.css"><style>
+.pt9{border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}.pt9 dl>div{padding:14px 18px;border-top:1px solid var(--line)}.pt9 dt{font-weight:400;color:var(--soft);font-size:16px}.pt9 dd{padding:0;margin:2px 0 0;font-weight:600;font-size:19px;line-height:1.4;overflow-wrap:anywhere}.pt9 .buco dd{color:var(--bad)}.pt-su{padding:14px 18px;font-size:17px}.pt-giu{padding:14px 18px;border-top:1px solid var(--line);font-size:16px;color:var(--soft)}
+</style></head><body>
+<header class="top"><div class="in"><a class="logo" href="./"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#dcf56b"/><circle cx="11" cy="17" r="4.5" fill="none" stroke="#103a35" stroke-width="3"/><circle cx="23" cy="17" r="4.5" fill="none" stroke="#103a35" stroke-width="3"/><path d="M15 17h4" stroke="#103a35" stroke-width="3"/></svg>Costalva</a><h1>Cosa stai per firmare</h1><p id="su">In parole semplici, prima di firmare.</p></div></header>
+<main><div class="in"><div id="f" aria-live="polite"></div>
+<p class="small">Da questa pagina non si paga e non si firma niente. Le risposte sono scritte dentro il codice che hai inquadrato: nessuno le salva.</p>
+<div class="cta"><h2 style="margin:0">Hai altri contratti che non capisci?</h2><p>Bollette, telefono, assicurazioni, palestra: Costalva te li spiega in parole semplici e ti dice come uscirne. È gratis e non ti registri.</p><a class="bt" href="./">Prova con un tuo contratto</a></div>
+<p class="small">Costalva è una prova di Manuel Sorrentino, a Roma. Non prende soldi dai fornitori. Non è un parere legale.</p></div></main>
+<script>
+function sgonfia(s){
+ const LB=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],LE=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],DB=[1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577],DE=[0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13],OR=[16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15];
+ let p=0,b=0,n=0,w=0,o=new Uint8Array(Math.max(65536,s.length*5));
+ const bit=k=>{while(n<k){if(p>=s.length)throw Error('zip');b|=s[p++]<<n;n+=8}const v=b&((1<<k)-1);b>>>=k;n-=k;return v};
+ const albero=l=>{const c=new Uint16Array(16),a=new Uint16Array(17),y=[];for(const x of l)c[x]++;c[0]=0;for(let i=1;i<16;i++)a[i+1]=a[i]+c[i];l.forEach((x,i)=>{if(x)y[a[x]++]=i});return{c,y}};
+ const leggi=h=>{let k=0,f=0,i=0;for(let l=1;l<16;l++){if(!n){if(p>=s.length)throw Error('zip');b=s[p++];n=8}k|=b&1;b>>>=1;n--;const c=h.c[l];if(k-c<f)return h.y[i+(k-f)];i+=c;f=(f+c)<<1;k<<=1}throw Error('zip')};
+ const posto=k=>{if(w+k>o.length){const z=new Uint8Array(Math.max(o.length*2,w+k));z.set(o);o=z}};
+ for(let u=0;!u;){u=bit(1);const t=bit(2);
+  if(!t){b=n=0;const l=s[p]|s[p+1]<<8;p+=4;posto(l);o.set(s.subarray(p,p+l),w);w+=l;p+=l;continue}
+  if(t===3)throw Error('zip');let L,D;
+  if(t===1){L=albero(Array.from({length:288},(_,i)=>i<144?8:i<256?9:i<280?7:8));D=albero(Array(30).fill(5))}
+  else{const a=bit(5)+257,d=bit(5)+1,q=bit(4)+4,z=Array(19).fill(0);for(let i=0;i<q;i++)z[OR[i]]=bit(3);const h=albero(z),r=[];while(r.length<a+d){const y=leggi(h);if(y<16)r.push(y);else{const v=y===16?r.at(-1):0;for(let k=y===16?3+bit(2):y===17?3+bit(3):11+bit(7);k--;)r.push(v)}}L=albero(r.slice(0,a));D=albero(r.slice(a,a+d))}
+  for(;;){const y=leggi(L);if(y<256){posto(1);o[w++]=y}else if(y===256)break;else{const l=LB[y-257]+bit(LE[y-257]),d=leggi(D),z=DB[d]+bit(DE[d]);if(z>w)throw Error('zip');posto(l);for(let i=0;i<l;i++,w++)o[w]=o[w-z]}}
+  if(w>12e7)throw Error('grande')}
+ return o.subarray(0,w)}
+/* IL CONTRATTO CHE SI SPIEGA DA SOLO. Chi vende risponde alle domande del cliente; le risposte stanno dentro il codice QR, non su un server.
+   Questa parte la usano sia il sito sia la pagina che si apre inquadrando il codice */
+const DOM9=[['cosa','Cosa compri?'],['prezzo','Quanto paghi in tutto?'],['paga','Quando paghi?'],['quando','Quando è pronto?'],['ritardo','E se è in ritardo?'],['fuori','Cosa non è compreso?'],['guasto','Se qualcosa non va?'],['idea','Se cambi idea?'],['chiama','Chi chiami?']];
+/* Solo testo: niente link, niente conti dove pagare. Così nessuno può usare il codice per imbrogliare */
+const puli9=(s,n=170)=>String(s??'').replace(/[<>\u0000-\u001f\u200b-\u200f\u202a-\u202e]/g,' ').replace(/\bIT\s?\d{2}\s?[A-Z](?:\s?[0-9A-Z]){20,24}\b/gi,'[conto tolto]').replace(/(?:https?:\/\/|www\.)\S+|\b[\w-]+\.(?:com|it|net|org|eu|info|me|io|ly|app|shop|online|site|link)(?:\/\S*)?\b/gi,'[link tolto]').replace(/\s+/g,' ').trim().slice(0,n);
+const esc9=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+function foglio9(o){
+ const chi=puli9(o.chi,60)||'chi ti vende',r=DOM9.map(([k,d])=>[d,puli9(o[k])]),n=r.filter(x=>x[1]).length;
+ return`<div class="pt9"><p class="pt-su">Risponde a <b>${n===9?'tutte e 9 le domande':n+' domande su 9'}</b></p><dl>${r.map(([d,t])=>`<div${t?'':' class="buco"'}><dt>${d}</dt><dd>${t?esc9(t):'Non c’è scritto. Chiedilo prima di firmare.'}</dd></div>`).join('')}</dl><p class="pt-giu">L’ha scritto <b>${esc9(chi)}</b>, e Costalva non l’ha controllato. Vale il contratto che firmi: se dice un’altra cosa, fattela spiegare prima.</p></div>`}
+const b64in=b=>{let s='';for(const x of b)s+=String.fromCharCode(x);return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')},b64fuori=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+const CAMPI9=['chi',...DOM9.map(x=>x[0])];
+async function chiudi9(o){const t=new TextEncoder().encode(JSON.stringify(CAMPI9.map(k=>puli9(o[k],k==='chi'?60:170))));let z=null;try{z=new Uint8Array(await new Response(new Blob([t]).stream().pipeThrough(new CompressionStream('deflate-raw'))).arrayBuffer())}catch{}return z&&z.length<t.length?'z'+b64in(z):'b'+b64in(t)}
+function apri9(s){try{const b=b64fuori(s.slice(1)),a=JSON.parse(new TextDecoder().decode(s[0]==='z'?sgonfia(b):b));return Array.isArray(a)?Object.fromEntries(CAMPI9.map((k,i)=>[k,typeof a[i]==='string'?a[i]:''])):null}catch{return null}}
+const mostra9=()=>{const o=location.hash.length>4?apri9(location.hash.slice(1)):null,f=document.getElementById('f');f.innerHTML=o?foglio9(o):'<p class="att"><b>Qui non c’è niente da leggere.</b> Il codice è incompleto: inquadralo di nuovo, o chiedi a chi ti ha dato il contratto.</p>';document.getElementById('su').textContent=o&&puli9(o.chi,60)?'Te lo spiega '+puli9(o.chi,60)+'.':'In parole semplici, prima di firmare.'};
+addEventListener('hashchange',mostra9);mostra9();
+</script></body></html>
