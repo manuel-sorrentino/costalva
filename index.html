@@ -449,6 +449,8 @@ function mostraV(v,{storia=true,su=true,fuoco=false}={}){
 /* costalva.com/#tim apre l'elenco con TIM già scelto; #crash, #cambia, #spiega e #uscire aprono l'agente al punto giusto */
 function rotta(primo){
  const h=location.hash.slice(1),V0={storia:false,su:!!primo},parte=f=>{try{history.replaceState(null,'','#agente')}catch{}mostraV('agente',{storia:false});f()};
+ /* Chi ha segnato solo cose dell'impresa la ritrova già aperta; la pagina per i clienti è sempre dell'impresa */
+ if(S.w==='casa'&&(h==='clienti'||primo&&!/casa$/.test(h)&&[MS,ML].some(l=>l.some(x=>x.w==='impresa'))&&![MS,ML].some(l=>l.some(x=>x.w==='casa')))){S.w='impresa';S.c=[];fill();if(!STORIA.some(m=>m.r==='u'))azzera();demo();quante7();if(vistaOra()==='spese')pagina7()}
  if(h==='lettera'){mostraV('conti',{storia:false});return lettera(primo?2:1)}
  if(h==='privacy'){if(vistaOra()==='agente')mostraV('home',{storia:false});return privacy()}
  if(VISTE.includes(h))return mostraV(h,V0);
