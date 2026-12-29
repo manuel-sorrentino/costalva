@@ -122,7 +122,8 @@ summary::after{content:'';flex:none;width:9px;height:9px;margin:-4px 4px 0 0;bor
 .ult{border-radius:16px;background:var(--lime);color:#0f2b27;padding:20px;display:grid;gap:7px}.ult p{margin:0;max-width:none}.ult .gg{font:400 clamp(32px,8.6vw,44px)/1.08 Gelasio,Georgia,serif}.ult .do{margin-top:8px}.ult .rem{background:#0f2b27;color:#fff;border-color:transparent}
 .plan{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden}.plan li{display:grid;grid-template-columns:74px minmax(0,1fr);gap:0 14px;padding:16px 18px}.plan li+li{border-top:1px solid var(--line)}.plan time,.plan .qn{line-height:1.25;font-size:14px;color:var(--soft)}.plan time b{display:block;font:400 32px/1 Gelasio,Georgia,serif;color:var(--ink)}.plan .do{margin-top:9px}
 .prom fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}.prom label:not(.vh){display:flex;align-items:center;gap:13px;min-height:54px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:6px 16px;cursor:pointer;font-weight:600}.prom label:has(input:checked){border-color:var(--act);box-shadow:inset 0 0 0 1px var(--act)}.prom input{flex:none;width:22px;height:22px;min-height:0;accent-color:var(--act)}.dom.prom textarea{min-height:70px}
-.tre3{margin:0;padding-left:22px;display:grid;gap:9px}.perche{list-style:none;margin:0}
+.tre3{margin:0;padding-left:22px;display:grid;gap:9px}
+.b>.sc9{justify-self:stretch}.sc9{display:grid;gap:6px;max-width:460px;margin:4px 0 2px}.ba9{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}.ba9 i{height:14px;background:var(--bar)}.ba9 i:first-child{border-radius:7px 0 0 7px}.ba9 i:last-child{border-radius:0 7px 7px 0}.ba9 .qui{background:var(--best)}.nu9{display:grid;grid-template-columns:1fr 2fr 2fr 2fr 1fr}.nu9 span{display:grid;justify-items:center;text-align:center;font-size:14px;line-height:1.25;color:var(--soft);padding:0 2px}.nu9 span:first-child{grid-column:2}.nu9 b{font-size:19px;line-height:1.3;color:var(--ink);white-space:nowrap}.tu9{position:relative;height:34px}.tu9 b{position:absolute;left:clamp(46px,var(--x),calc(100% - 46px));transform:translateX(-50%);white-space:nowrap;line-height:1.3}.tu9::after{content:'';position:absolute;left:var(--x);bottom:0;transform:translateX(-50%);border:6px solid transparent;border-top-color:var(--ink);border-bottom:0}.perche{list-style:none;margin:0}
 #foto{display:grid;gap:12px;border-top:1px solid var(--line);padding:18px 0}#foto-fogli{display:grid;gap:10px}#foto canvas{display:block;width:100%;max-width:460px;height:auto;border:1px solid var(--line);border-radius:12px;touch-action:none;cursor:crosshair}#foto button:disabled{opacity:.45}#foto-manda{width:100%;max-width:460px;min-height:58px;border-radius:14px;background:var(--act);color:var(--su);font-size:18px;font-weight:700;text-align:center}#foto .do{gap:2px 20px}#foto .do button{min-height:44px;text-decoration:underline;text-underline-offset:3px;font-weight:600}
 #doc{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;margin:0 0 6px;border-radius:12px;background:var(--tint);padding:4px 16px}#doc b{overflow-wrap:anywhere}#doc button{min-height:40px;text-decoration:underline;text-underline-offset:3px;font-weight:600}
 #log>.u small{display:block;margin-top:4px;font-size:14px;font-weight:500}#log>.u.foto{display:grid;gap:10px;justify-items:end}.fo-es{display:block;width:150px;height:auto;border-radius:8px}.testo-es{margin-top:6px;font-size:16px;font-weight:400;text-align:left}.testo-es summary{min-height:40px;justify-content:flex-start}.testo-es p{margin:8px 0 0}
@@ -618,11 +619,13 @@ const SCOOTER=/scooter|\bvespa\b|motorin|ciclomotor|cinquantin/,DI={auto:'dell�
 const kR=m=>m==='moto'&&RCA.sc?'scooter':m,femm=m=>PRIV(m)&&kR(m)!=='scooter';
 const una=p=>{P=P.filter(x=>x.id!==p.id);metti(p)};
 function assicura(){
- const c=CHIEDE;CHIEDE={};RCA={m:c.m,d:c.d,sc:c.sc,fatti:new Set()};const va=m=>passa({...c,m});
+ const c=CHIEDE;CHIEDE={};RCA={m:c.m,d:c.d,sc:c.sc,pr:RCA.pr,fatti:new Set()};const va=(m,z)=>passa({...c,m,...z});
  if(c.m==='altra')return polizza(c.d);if(c.m)return va(c.m);
  dice('<b>Assicurazione.</b> Che polizza è?');
- scegli([...(S.w==='impresa'?[{t:'Auto o furgoni',f:()=>va('mezzi')}]:[{t:'Auto',f:()=>va('auto')},{t:'Moto',f:()=>va('moto')},{t:'Scooter',f:()=>{RCA.sc=1;va('moto')}}]),{t:S.w==='impresa'?'Capannone, infortuni o vita':'Casa, infortuni o vita',f:altrePolizze},{t:'Un’altra polizza',f:()=>polizza()}])}
-function passa(c){const m=RCA.m=c.m;if(c.d)RCA.d=c.d;if(c.sc)RCA.sc=1;RCA.su=c.su||0;
+ scegli([...(S.w==='impresa'?[{t:'Auto o furgoni',f:()=>va('mezzi')}]:[{t:'Auto',f:()=>va('auto')},{t:'Moto',f:()=>va('moto')},{t:'Scooter',f:()=>{RCA.sc=1;va('moto')}}]),{t:S.w==='impresa'?'Capannone, infortuni o vita':'Casa, infortuni o vita',f:altrePolizze},{t:'Un’altra polizza',f:()=>polizza()}]);
+ /* anche scritto: «è un Piaggio MP3 300» */
+ if(S.w==='casa')CUR.scritto=(s,t)=>{const z=polizzaIn(s+' assicurazione',t);return PRIV(z.m)&&s.length<90?()=>va(z.m,{sc:z.sc,tipo:z.tipo,tre:z.tre,pr:z.pr}):null}}
+function passa(c){const m=RCA.m=c.m;if(c.d)RCA.d=c.d;if(c.sc)RCA.sc=1;if(c.tre)RCA.tre=1;if(c.tipo&&m==='moto')RCA.k=c.tipo;if(c.pr>=0)RCA.pr=c.pr;RCA.su=c.su||0;
  if(c.media){if(PRIV(m))return prezzo(m,c.tipo||(m==='auto'?'auto':''),0,1);dice('Una media ufficiale per i furgoni e i mezzi delle imprese non ce l’ho, e non te la invento. Il modo più sicuro è chiedere almeno due preventivi.')}
  return c.v==='ferma'?ferma(m):c.v==='sconto'||c.v==='prezzo'&&!PRIV(m)?sconti(m):c.v==='prezzo'?prezzo(m,c.tipo,c.euro):c.v==='scade'?scade(m):rca(m)}
 function rca(m){
@@ -648,7 +651,8 @@ function quantoE(f,altre=[]){
  const li=scegli(altre,'<form class="dt"><label><span class="vh">Euro in un anno</span><input type="text" inputmode="decimal" autocomplete="off" placeholder="Es. 480 €" required></label><button class="q si">Avanti</button></form>'),i=li.querySelector('input');i.addEventListener('input',()=>i.setCustomValidity(''));
  li.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const n=amt(i.value);if(n==null||n<20||n>9999){i.setCustomValidity('Scrivi quanto paghi in un anno, per esempio 480');return i.reportValidity()}li.remove();avanti(`${eur(n)} l’anno`,()=>f(n))})}
 function prezzo(m,k,n,media){
- const sc=RCA.sc;if(m==='moto'&&!k){dice(['Vediamo se paghi più della media.','<b>Che mezzo è?</b>']);return scegli([{t:sc?'Oltre 50 cc':'Moto, o scooter oltre 50 cc',f:()=>prezzo(m,'moto',n,media)},{t:sc?'50 cc, un cinquantino':'Cinquantino',f:()=>prezzo(m,'cinquantino',n,media)}])}
+ if(PRO)return prezzoP(m,k,n,media);
+ k=k||(m==='moto'?RCA.k:'');const sc=RCA.sc;if(m==='moto'&&!k)return qualeMezzo(z=>{RCA.k=z;prezzo(m,z,n,media)},['Vediamo se paghi più della media.']);
  const da=!k&&!RCA.fatti.size;RCA.fatti.add('prezzo');k=k||m;const med=RC[k],un={auto:'un’auto',moto:sc?'una moto o uno scooter':'una moto',cinquantino:'un cinquantino'}[k],e=nb(`${med} €`);
  const esito=n=>{RCA.n=n;const g=n==null?0:Math.round(n-med),alto=g>med*.1;
   dice([n==null?`In Italia per ${un} si spendono in media <b>${e} l’anno</b> di sola RC. Quando trovi il tuo prezzo, confrontalo con questo.`:alto?`<b>Paghi circa ${nb(eur(g))} l’anno più della media.</b> In Italia per ${un} si spendono ${e} di sola RC. Contano anche provincia, età e classe di merito, ma con una differenza così conviene chiedere altri prezzi.`:g<-med*.1?`<b>Paghi meno della media:</b> in Italia per ${un} si spendono ${e} l’anno di sola RC. Prima della scadenza un confronto conviene lo stesso.`:`<b>Sei vicino alla media:</b> in Italia per ${un} si spendono ${e} l’anno di sola RC.`,'<b>Facciamo così, un pezzo per uno:</b>'],
@@ -732,9 +736,9 @@ const MOTO=/\bmoto\b|motorin|motocicl|scooter|\bvespa\b|ciclomotor|cinquantin/,A
  ALTRE=/\bcasa\b|\bvita\b|infortun|sanitari|salute|viaggi|condomin|capannon|negozi|professional|incendi|\bcane\b|\bmutuo\b/,NONASS=/manutenzion|finanziament|leasing|noleggi|benzin|gasolio|carburant|\bbollo\b|tagliand|meccanic|gomm|pneumatic|revision|\bmult[ae]\b|lavatric|caff|elettric|ricaric|parchegg|\brat[ae]\b/;
 /* Quello che la persona ha già scritto sull'assicurazione: mezzo, problema, importo, data. Così non glielo richiedo */
 function polizzaIn(s,t){
- const mz=MOTO.test(s)?'moto':AUTO.test(s)?'auto':LAVORO.test(s)?'furgone':'',x=s.match(/(\d[\d.]*(?:,\d+)?)\s*(?:€|euro|a?l{1,2}[’' ]?anno|al mese)/),n=x&&amt(x[1]),su=x&&/(?:aument|alzat|salit|rincar|cresciut)\w*\s+(?:di\s+|quasi\s+|circa\s+)*$/.test(s.slice(0,x.index))||x&&/^\s*(?:€|euro)?\s*(?:in )?pi[uù]\b/.test(s.slice(x.index+x[0].length))?n:0,e=n&&!su?n*(/al mese|mensil/.test(s)?12:/semestr|\bsei mesi|\b6 mesi/.test(s)?2:1):null,r=x?s.replace(x[0],''):s;
- const c={su,media:!n&&/in media|mediamente|di solito|normalmente|quanto (?:costa|dovrei|viene|si (?:paga|spende))/.test(s)?1:0,sc:SCOOTER.test(s)?1:0,m:mz?S.w==='casa'?mz:'mezzi':ALTRE.test(s)?'altra':'',v:/\bferm[aoi]\b|sospen|garage|inverno|non (?:la|lo) us|solo (?:d['’ ]?estate|in estate|qualche mese)|pochi mesi|stagional/.test(s)?'ferma':/scont/.test(s)?'sconto':e||/\bmeno\b|tropp|\bcar[aoi]\b|cost|aument|risparmi|prezz|\balt[ao]\b/.test(s)?'prezzo':/scad|rinnov/.test(s)?'scade':'',euro:e>=20&&e<=9999?e:null,tipo:/cinquantin|ciclomotor|\b50 ?cc/.test(r)?'cinquantino':/\bmoto\b|motocicl/.test(r)||/\b(?:125|150|200|250|300|350|400)\b/.test(r)?'moto':''};
- c.d=c.v==='ferma'?'':dataIn(t);if(c.d&&!c.v)c.v='scade';return c}
+ const z9=mezzoIn(s),mz=MOTO.test(s)||z9?.m==='moto'&&(z9.forte||/assicur|polizz|\brca?\b/.test(s))?'moto':AUTO.test(s)?'auto':LAVORO.test(s)?'furgone':z9?.m==='auto'&&/assicur|polizz/.test(s)?'auto':'',x=s.match(/(\d[\d.]*(?:,\d+)?)\s*(?:€|euro|a?l{1,2}[’' ]?anno|al mese)/),n=x&&amt(x[1]),su=x&&/(?:aument|alzat|salit|rincar|cresciut)\w*\s+(?:di\s+|quasi\s+|circa\s+)*$/.test(s.slice(0,x.index))||x&&/^\s*(?:€|euro)?\s*(?:in )?pi[uù]\b/.test(s.slice(x.index+x[0].length))?n:0,e=n&&!su?n*(/al mese|mensil/.test(s)?12:/semestr|\bsei mesi|\b6 mesi/.test(s)?2:1):null,r=x?s.replace(x[0],''):s;
+ const c={su,media:!n&&/in media|mediamente|di solito|normalmente|quanto (?:cost\w+|dovrei|vien\w*|si (?:paga|spende)|pagano|spendono|pagherei)|(?:che|quali) prezz|prezz\w* (?:trov|ci sono|hai|vedi|fanno)|trov\w* .{0,24}prezz/.test(s)?1:0,sc:SCOOTER.test(s)||z9?.sc?1:0,tre:z9?.tre||0,pr:provIn(s,0,t),m:mz?S.w==='casa'?mz:'mezzi':ALTRE.test(s)?'altra':'',v:/\bferm[aoi]\b|sospen|garage|inverno|non (?:la|lo) us|solo (?:d['’ ]?estate|in estate|qualche mese)|pochi mesi|stagional/.test(s)?'ferma':/scont/.test(s)?'sconto':e||/\bmeno\b|tropp|\bcar[aoi]\b|cost|aument|risparmi|prezz|\balt[ao]\b/.test(s)?'prezzo':/scad|rinnov/.test(s)?'scade':'',euro:e>=20&&e<=9999?e:null,tipo:z9?.m==='moto'?z9.tipo:/cinquantin|ciclomotor|\b50 ?cc/.test(r)?'cinquantino':/\bmoto\b|motocicl/.test(r)||/\b(?:125|150|200|250|300|350|400)\b/.test(r)?'moto':''};
+ c.d=c.v==='ferma'?'':dataIn(t);if(c.d&&!c.v)c.v='scade';if(c.pr>=0&&!c.v&&!n&&mz)c.media=1;return c}
 /* «Scade il 15 febbraio»: la data scritta vale come risposta, con l’anno più vicino */
 const dataIn=t=>{const g=[...giorniIn(t)];if(g.length!==1)return'';const[a,b]=g[0].split('-').map(Number),y=day0().getFullYear(),c=[y-1,y,y+1].map(n=>new Date(n,b-1,a)).filter(d=>d.getMonth()===b-1&&d>=plus(day0(),-40));return c.length?iso(c[0]):''};
 function capisci(t,diretto){
@@ -784,9 +788,11 @@ $('scrivi').addEventListener('submit',e=>{e.preventDefault();const t=$('msg').va
  const g=CUR?.li.querySelector('input[type=date]'),m=g&&t.match(/^(\d{1,2})[\/. -](\d{1,2})[\/. -](\d{4})$/);if(m){g.value=`${m[3]}-${m[2].padStart(2,'0')}-${m[1].padStart(2,'0')}`;if(g.value)return CUR.li.querySelector('form').requestSubmit()}
  const q=CUR?.li.querySelector('input[inputmode=decimal]'),z=q&&(q.dataset.mese?amt((s.match(/\d[\d.]*(?:,\d+)?/)||[''])[0]):polizzaIn(s,t).euro||amt((s.match(/^(?:\D{0,20}\s)?(\d[\d.]*(?:,\d+)?)$/)||[])[1]||''));if(z){q.value=String(z).replace('.',',');return CUR.li.querySelector('form').requestSubmit()}
  if(c)return CUR.vai(c);
+ const sc9=CUR?.scritto?.(nu(t),t);if(sc9){const li=CUR.li;CUR=null;li.remove();return avanti(corto(t),sc9)}
  const poi0=!AI&&CUR&&!CUR.ciao0&&CUR.o.find(x=>x.si&&x.f);if(poi0&&s.length<60&&/^(?:ok |sì |si |va bene |certo |allora )*(?:scriv(?:il[ao]|imel[ao]|i)|prepar(?:al[ao]|amel[ao]|i|a)|mandamel[ao]|dammi il testo|cosa (?:gli |le )?scrivo|come (?:la |lo )?scrivo|fallo|facciamolo|procedi|volentieri|sì grazie|si grazie|ok|certo|va bene)\b[^?]*\??$/.test(s)){const li=CUR.li;CUR=null;li.remove();return avanti(corto(t),poi0.f)}
  const prima=CUR;CUR?.li.remove();const d=LOG.querySelector('.q0');d?.remove();
  if(AI&&t.length>(CRASH?/\d/.test(t)&&!/\?\s*$/.test(t)?CAMBIA?20:60:150:700)){const u=avanti(corto(t),()=>{});STORIA.at(-1).t=CRASH?'Ecco il testo del contratto.':'Spiegami il testo che ho incollato. Se dentro c’è una mia domanda, rispondi a quella.';return mandaTesto(t,'il testo che hai incollato',u)}
+ const pz9=AI&&!SA.find(k=>k.id==='sto-male').ok(nu(t))&&prezzoSubito(t);if(pz9)return avanti(corto(t),pz9);
  const mia=AI&&!SA.find(k=>k.id==='sto-male').ok(nu(t))&&(seguoL(t)?'ho-mandato':t.length<160&&lettL().length&&SA.find(k=>k.id==='zitti').ok(nu(t))?'zitti':'');
  avanti(corto(t),u=>mia?SA.find(k=>k.id===mia).f(t,nu(t)):AI?vivo(u,prima):capisci(t))});
 $('msg').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();$('scrivi').requestSubmit()}});
@@ -2177,6 +2183,90 @@ async function dalServer(c,{signal,onText,images}){
 const nota=()=>{$('come').innerHTML=AI?'<b>Risponde un’AI, e può sbagliare.</b> Copri nome, indirizzo e codici. Date, offerte e fonti nei riquadri vengono da dati controllati.':'Qui l’agente segue regole e dati controllati a mano: quello che scrivi resta su questo dispositivo. Se mandi un caso, lo legge l’AI e la risposta la controlla una persona.'};
 const pulsanti=()=>{$('allega').hidden=!FOTO&&!PDF_SI;const tA=FOTO?'Foto o PDF':'Apri un PDF';$('allega').title=tA;$('allega').setAttribute('aria-label',tA);for(const b of document.querySelectorAll('[data-file]')){b.textContent=tA;b.hidden=$('allega').hidden}$('file').accept=FOTO?'image/*,application/pdf,.pdf':'application/pdf,.pdf';$('file').multiple=!!FOTO};
 $('piano').addEventListener('click',()=>{CTL?.abort();LOG.querySelector('.q0')?.remove();CUR=null;Q=[];const n=LOG.lastElementChild;fine();conta2();mostra(n,1)});
+/* ---------- il mezzo scritto a parole, e quanto pagano gli altri nella tua provincia (IVASS, indagine IPER, tavola A12) ---------- */
+const PRO=null,DOP9=new Set([]),IT9={cinquantino:[119,163,240],moto:[174,260,390],auto:[277,367,497]};
+const TAV9=[['IVASS','https://www.ivass.it/pubblicazioni-e-statistiche/statistiche/comunicazioni-statistiche/2026/cs-n-7-2026/index.html']],FAQ9=[['IVASS (Preventivass)','https://www.ivass.it/consumatori/preventivatore/faq-preventivatore/index.html']];
+const SC9='mp3|piaggio|vespa|beverly|medley|liberty|zip|xevo|typhoon|nrg|scarabeo|sportcity|kymco|agility|xciting|downtown|people|sym|citycom|joyride|burgman|t-?max|x-?max|n-?max|tricity|aerox|majesty|x-?adv|pcx|sh|metropolis|kisbee|qooder|askoll|lambretta|malaguti|primavera|sprint|gts|scooter|scooterone|motorino|motociclo',
+ MO9='ducati|kawasaki|harley|triumph|ktm|guzzi|mv agusta|royal enfield|husqvarna|yamaha|honda|suzuki|bmw|aprilia|benelli|peugeot|africa twin|transalp|hornet|monster|moto',
+ NOSC9=/\b(?:mp3|piaggio|vespa|beverly|medley|xevo|typhoon|nrg|scarabeo|sportcity|kymco|agility|xciting|downtown|citycom|joyride|burgman|t-?max|x-?max|n-?max|tricity|aerox|majesty|x-?adv|pcx|sh ?\d{2,3}|honda sh|metropolis|kisbee|qooder|askoll|lambretta|malaguti|scooterone)\b|\b(?:tre|3) ruote\b|\btriciclo\b/,
+ NOMO9=/\b(?:ducati|kawasaki|harley|triumph|ktm|guzzi|mv agusta|royal enfield|husqvarna|africa twin|transalp|hornet|naked|enduro|motard|custom)\b/,
+ NOAU9=/\b(?:fiat|panda|punto|tipo|500x|500l|ypsilon|golf|polo|clio|twingo|captur|fiesta|focus|puma|kuga|corsa|astra|mokka|c3|208|2008|308|3008|yaris|aygo|qashqai|juke|duster|sandero|dacia|renault|volkswagen|audi|mercedes|opel|ford|citroen|toyota|nissan|hyundai|kia|seat|skoda|volvo|jeep|renegade|land rover|discovery|smart|tesla|alfa romeo|giulietta|stelvio|lancia|mazda|suv|berlina|utilitaria|station wagon)\b/,
+ GROSSO9=/\b(?:mp3|beverly|medley|xevo|xciting|downtown|citycom|burgman|t-?max|x-?max|n-?max|tricity|majesty|x-?adv|pcx|metropolis|qooder|scooterone|triciclo)\b|\b(?:tre|3) ruote\b/,
+ TRE9=/\b(?:mp3|tricity|metropolis|qooder|niken|triciclo)\b|\b(?:tre|3) ruote\b/;
+/* «Piaggio MP3 300 del 2015»: scooter, oltre 50 cc, tre ruote. L'anno non è una cilindrata, e nemmeno un prezzo */
+const CIL9=RegExp(`\\b(\\d{2,4}) ?(?:cc|cm3)\\b|\\b(?:${SC9}|${MO9})(?: [a-z]{2,12})? (\\d{2,4}) ?(?:i|ie|abs|hpe|s|r)?\\b(?! ?(?:€|euro|al mese|a?ll?.?anno))`);
+const SOLO9=RegExp(`^(?:${SC9})\\b`);
+function mezzoIn(s){
+ if(/\b(?:ape|porter)\b/.test(s)&&/piaggio/.test(s))return null;
+ const x=s.match(CIL9),y=x&&+(x[1]||x[2]),cc=y&&!(y>=1950&&y<=2035)&&y>=49&&y<=2500?y:0,sc=SCOOTER.test(s)||NOSC9.test(s)||!!cc&&SOLO9.test(x[0]),mo=/\bmoto\b|motocicl/.test(s)||NOMO9.test(s),au=AUTO.test(s)||NOAU9.test(s);
+ if(!sc&&!mo&&!au&&!(cc&&/\bcc\b/.test(s)))return null;
+ const due=sc||mo||cc&&/\bcc\b/.test(s)&&!au;
+ return due?{m:'moto',sc:sc?1:0,cc,tipo:/cinquantin|ciclomotor/.test(s)||cc&&cc<=50?'cinquantino':cc||mo||GROSSO9.test(s)?'moto':'',tre:TRE9.test(s)?1:0,forte:NOSC9.test(s)&&(!!cc||/piaggio|kymco|vespa|honda sh|scooter/.test(s))||NOMO9.test(s)&&!!cc}:{m:'auto',sc:0,cc:0,tipo:'auto',tre:0,forte:false}}
+/* La provincia scritta a parole o con la sigla. «Fermo», «Prato» e simili valgono solo se è chiaro che sono un posto */
+function provIn(s,risposta,t=''){
+ if(!PRO)return-1;
+ const q=` ${s.replace(/[^a-z]+/g,' ').trim()} `,g=t.match(risposta?/(?:^|[\s(])([A-Z]{2})[).]?\s*$/:/\(([A-Z]{2})\)/);
+ if(g){const i=PRO.findIndex(p=>p.s===g[1]);if(i>=0)return i}
+ const corta=q.trim().split(' ').length<5;let meglio=-1,n=0;
+ PRO.forEach((p,i)=>{for(const a of p.a)if(a.length>n&&q.includes(` ${a} `)&&(!DOP9.has(a)||risposta&&corta||q.includes(` a ${a} `)||q.includes(` ad ${a} `)||q.includes(` provincia di ${a} `)||q.includes(` provincia ${a} `))){meglio=i;n=a.length}});
+ if(meglio<0&&risposta&&q.trim().length>2){const u=PRO.map((p,i)=>[i,p.a.some(a=>a.startsWith(q.trim()))]).filter(x=>x[1]);if(u.length===1)return u[0][0]}
+ return meglio}
+/* «Che mezzo è?»: si può scegliere o scrivere il modello */
+function qualeMezzo(f,testa=[]){
+ const sc=RCA.sc,chiedi=(o=[])=>{dice([...o,'<b>Che mezzo è?</b> Scegli, o scrivimi il modello: per esempio «Vespa 125».']);
+  scegli([{t:sc?'Oltre 50 cc':'Moto, o scooter oltre 50 cc',f:()=>f('moto')},{t:sc?'50 cc, un cinquantino':'Cinquantino',f:()=>f('cinquantino')}]);
+  CUR.scritto=s=>{const z=mezzoIn(s),n=+(s.match(/^\D{0,24}\b(\d{2,4})\b\D{0,12}$/)||[])[1],k=z?.m==='moto'&&z.tipo||(n>=49&&n<=1300?n<=50?'cinquantino':'moto':'');
+   if(k)return()=>{if(z?.sc)RCA.sc=1;if(z?.tre)RCA.tre=1;f(k)};
+   if(z?.m==='moto')return()=>{if(z.sc)RCA.sc=1;dice('<b>Di che cilindrata?</b> È sul libretto, alla voce P.1.');scegli([{t:'Oltre 50 cc',f:()=>f('moto')},{t:'50 cc',f:()=>f('cinquantino')}]);const g=CUR;CUR.scritto=x=>{const y=+(x.match(/\b(\d{2,4})\b/)||[])[1];return y>=49&&y<=2500?()=>f(y<=50?'cinquantino':'moto'):null};return g};
+   return/^(?:boh|non (?:lo )?s[oa]|non ricordo)/.test(s)?()=>chiedi(['È sul libretto, alla voce P.1: è la cilindrata.']):null}};
+ chiedi(testa)}
+function chiediP(f,testa=[]){
+ const dopo=i=>()=>{RCA.pr=i;f()},chiedi=(o)=>{dice(o);
+  const li=scegli([{t:'Salta questa domanda',f:dopo(-1)}],`<form class="dt"><label><span class="vh">Provincia</span><input type="text" list="pr9" autocomplete="off" autocapitalize="words" placeholder="Es. Roma" required></label><button class="q si">Avanti</button></form>`),i=li.querySelector('input');
+  if(!$('pr9')){const d=document.createElement('datalist');d.id='pr9';d.innerHTML=PRO.map(p=>`<option value="${esc(p.n)}">`).join('');document.body.append(d)}
+  i.addEventListener('input',()=>i.setCustomValidity(''));
+  li.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const p=provIn(nu(i.value),1,i.value);if(p<0){i.setCustomValidity('Non la trovo: scrivi la provincia, per esempio Roma');return i.reportValidity()}li.remove();avanti(PRO[p].n,dopo(p))});
+  CUR.scritto=(s,t)=>{const p=provIn(s,1,t);if(p>=0)return dopo(p);
+   if(/^(?:no\b|salta|preferisco|non (?:te )?lo dico)/.test(s))return dopo(-1);
+   if(/^(?:e )?perche\b|a cosa (?:ti )?serve|che c'entra|cosa c'entra/.test(s)){const x=PRO.find(p=>p.s==='NA').moto[1],y=PRO.find(p=>p.s==='MI').moto[1];return()=>chiedi([`Perché da lì dipende gran parte del prezzo. Per moto e scooter metà di Napoli paga meno di ${nb(x+' €')}, metà di Milano meno di ${nb(y+' €')}.`,'<b>In che provincia vivi?</b>'])}
+   return s.split(' ').length<4&&!/\?/.test(t)?()=>chiedi(['Questa non la trovo. Scrivi la provincia, per esempio «Roma».']):null}};
+ chiedi([...testa,'<b>In che provincia vivi?</b> Il prezzo cambia molto da un posto all’altro.'])}
+/* Pago troppo? Prima il mezzo, poi la provincia, poi il prezzo. E il confronto con chi vive lì */
+function prezzoP(m,k,n,media){
+ const da=!RCA.fatti.size,su=RCA.su?[`<b>${nb(eur(RCA.su))} in più non sono pochi.</b> Vediamo se adesso paghi troppo.`]:[],non=media&&!RCA.detto9?['Ogni compagnia fa il prezzo sulla tua targa e sul tuo codice fiscale: io non lo vedo. Però so quanto pagano gli altri.']:[];
+ k=k||(m==='moto'?RCA.k:'auto');if(k)RCA.k=k;
+ if(m==='moto'&&!k){RCA.detto9=1;return qualeMezzo(z=>{RCA.k=z;prezzoP(m,z,n,media)},non.length?non:su.length?su:da?['Vediamo se paghi troppo.']:[])}
+ if(RCA.pr==null){const t=non.length?non:RCA.detto9?[]:su.length?su:da?['Vediamo se paghi troppo.']:[];RCA.detto9=1;return chiediP(()=>prezzoP(m,k,n,media),t)}
+ RCA.detto9=1;RCA.fatti.add('prezzo');
+ if(n||media)return esitoP(m,k,n||null,non);
+ dice(['<b>Quanto paghi in un anno, solo per la RC?</b>','È scritto sulla polizza. Non contare furto, infortuni e assistenza.']);
+ quantoE(x=>esitoP(m,k,x),[{t:'Non lo so',f:()=>esitoP(m,k,null)}])}
+/* La scala: quattro pezzi uguali, un pezzo è una persona su quattro. «Tu» sta dove sta il tuo prezzo */
+function scala9([a,b,c],n){
+ const x=n==null?null:n<=a?Math.max(4,25*(n-a*.4)/(a*.6)):n<=b?25+25*(n-a)/(b-a):n<=c?50+25*(n-b)/(c-b):Math.min(96,75+25*(n-c)/c);
+ return`<div class="sc9" role="img" aria-label="In un anno, solo RC: uno su quattro paga meno di ${a} €, metà meno di ${b} €, tre su quattro meno di ${c} €.${n==null?'':` Tu ${eur(n)}.`}"><p class="small soft">Quanti pagano meno di così, in un anno e solo RC</p>${x==null?'':`<div class="tu9" style="--x:${x.toFixed(1)}%"><b>Tu ${nb(eur(n))}</b></div>`}<div class="ba9">${[0,1,2,3].map(i=>`<i${n!=null&&(n<=a?0:n<=b?1:n<c?2:3)===i?' class="qui"':''}></i>`).join('')}</div><div class="nu9"><span><b>${a} €</b>1 su 4</span><span><b>${b} €</b>la metà</span><span><b>${c} €</b>3 su 4</span></div></div>`}
+function esitoP(m,k,n,testa=[]){
+ RCA.n=n;const p=RCA.pr>=0?PRO[RCA.pr]:null,qui=p?.[k],q=qui||IT9[k],[a,b,c]=q,dove=qui?p.d:'in Italia',D=dove[0].toUpperCase()+dove.slice(1),e=x=>nb(x+' €'),
+  chi={auto:'chi ha un’auto',moto:RCA.sc?'chi ha uno scooter o una moto':'chi ha una moto o uno scooter',cinquantino:'chi ha un cinquantino'}[k],d=n==null?0:Math.round(n-b),anche='Contano anche età, classe di merito e incidenti';
+ const[su,giu]=n==null?[`<b>${D} metà di ${chi} paga meno di ${e(b)} l’anno</b>, di sola RC.`,`${anche}.`]
+  :n>=c?[`<b>Paghi tanto: ${dove} tre su quattro pagano meno di te.</b> Metà di ${chi} paga almeno ${e(d)} in meno.`,`${anche}, ma con una differenza così conviene chiedere altri prezzi.`]
+  :Math.abs(d)<=b*.05?[`<b>Paghi un prezzo di mezzo:</b> ${dove} metà di ${chi} paga meno di ${e(b)}, metà di più.`,`Uno su quattro paga meno di ${e(a)}: prima della scadenza un confronto conviene.`]
+  :d>0?[`<b>${D} metà di ${chi} paga almeno ${e(d)} meno di te.</b>`,`${anche}, ma un confronto conviene.`]
+  :n>a?[`<b>Paghi meno di tanti altri:</b> ${dove} metà di ${chi} paga almeno ${e(-d)} più di te.`,`Uno su quattro però paga meno di ${e(a)}: prima della scadenza un confronto conviene lo stesso.`]
+  :[`<b>Paghi poco: ${dove} tre su quattro pagano più di te.</b>`,'Prima della scadenza un confronto conviene lo stesso.'];
+ dice([...testa,p&&!qui?`Per ${esc(p.n)} i contratti sono troppo pochi per un confronto serio: ti do i numeri di tutta Italia.`:'',su],
+  `${scala9(q,n)}<p>${giu}</p><p><b>Facciamo così, un pezzo per uno:</b></p><ol class="tre3"><li>${RCA.tre?'<b>Tu guardi il libretto, alla voce J.1,</b> perché ha tre ruote. Se c’è scritto «motociclo», prendi i prezzi su Preventivass, il confronto pubblico: servono targa e codice fiscale. Se c’è scritto «triciclo», lì può non uscire niente: chiedi ad almeno due agenzie.':'<b>Tu prendi i prezzi delle altre</b> su Preventivass, il confronto pubblico. Servono targa e codice fiscale.'}</li><li><b>Torni qui con il più basso.</b> Ti dico quanto risparmi e cosa controllare prima di cambiare.</li><li><b>Io scrivo alla tua compagnia</b> la richiesta di sconto, con i numeri dentro.</li></ol><p>E se un familiare che vive con te ha una classe di merito migliore, puoi averla anche tu, anche se la sua è di ${m==='moto'?'un’auto':'una moto'}. Al rinnovo vale se da cinque anni non hai incidenti con colpa.</p><div class="do">${PV}</div><p class="small soft">Prezzi pagati davvero nel ${RC.quando}: ${linkF(TAV9)}. Regole: ${linkF([...RC.classe,...(RCA.tre?FAQ9:[])])}. La compagnia la scegli tu: io non ne consiglio nessuna.</p>`);
+ STORIA.at(-1).t+=`\n[Scala mostrata dalla pagina, ${dove}, ${chi}, sola RC in un anno: uno su quattro paga meno di ${a} €, metà meno di ${b} €, tre su quattro meno di ${c} €${n==null?'':`; la persona paga ${eur(n)}`}]`;
+ una({id:'rc-confronta',t:`Prendi un preventivo per l’assicurazione ${DI[kR(m)]}`,e:RCA.tre?'Su Preventivass, o in due agenzie se è un triciclo':'Su Preventivass, con targa e codice fiscale'});una({id:'rc-classe',t:'Chiedi la classe di merito migliore di casa',e:'Vale anche tra auto e moto'});
+ if(n!=null)NOTE.push(`Assicurazione ${DI[kR(m)]}: ${eur(n)} l’anno di RC`);rca(m)}
+/* Con l'AI accesa, la domanda sul prezzo di un'auto, una moto o uno scooter la prende la pagina: i numeri della provincia li ha lei */
+const ALTRO9=/preventiv|scad|rinnov|sinistr|incident|tampon|classe|bonus|sospen|ferm[aoi]\b|disd|vendut|rottam|rubat|furt|grandin|kasko|cristall|patente|rivals|massimal|scatola/;
+function prezzoSubito(t){
+ if(!PRO||S.w!=='casa'||t.length>160||DOC||CRASH)return null;const s=nu(t),c=polizzaIn(s,t);
+ return PRIV(c.m)&&/assicur|polizz|\brca?\b/.test(s)&&(c.media||c.v==='prezzo')&&!ALTRO9.test(s)?()=>{FINITO=false;CHIEDE=c;ORA='ass';ULTIMA='ass';SEG.set('ass',nome('ass'));P=P.filter(p=>p.c!=='ass');assicura()}:null}
+/* Il pulsante che l'AI può proporre: riparte da quello che la persona ha già scritto */
+if(PRO)APRI.provincia=['Guarda i prezzi della mia provincia',()=>{const x=suoi(),z=polizzaIn(nu(x),x),m=PRIV(z.m)?z.m:PRIV(RCA.m)?RCA.m:'';FINITO=false;ORA='ass';ULTIMA='ass';CHIEDE={m,sc:z.sc,tre:z.tre,tipo:z.tipo,pr:z.pr,media:1};assicura()}];
+
 /* QUELLO CHE SA. Le domande di tutti i giorni con la risposta già controllata: regole e fonti stanno in regole.json, qui c'è come si dicono e il passo dopo */
 const STORTE=[[/\bbol+et+([aei])\b/g,'bollett$1'],[/\bcont?r?at+([oi])\b/g,'contratt$1'],[/\bas+icuraz/g,'assicuraz'],[/\bab+on+ament/g,'abbonament'],[/\bpol+iz+([ae])\b/g,'polizz$1'],[/\baf+it+([oi])?\b/g,'affitt$1'],[/\bfat+ur/g,'fattur'],[/\bdis+det+a\b/g,'disdetta'],[/\btel+efon+/g,'telefon'],[/\bint+ern+et+\b/g,'internet'],[/\b(?:o|ho) (ricevut|firmat|comprat|pagat|trovat|vendut)/g,'ho $1'],[/\bpk\b|\bxke\b|\bperke\b/g,'perche'],[/\bnn\b/g,'non'],[/\bcmq\b/g,'comunque']];
 const nu=s=>STORTE.reduce((x,[r,v])=>x.replace(r,v),piano(String(s)).toLowerCase().replace(/[’`´]/g,"'")).replace(/\s+/g,' ').trim();
