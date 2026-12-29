@@ -3000,6 +3000,8 @@ $('sp-lista').addEventListener('click',e=>{const b=e.target.closest('[data-togli
 $('sp-via').addEventListener('click',()=>{MS=MS.filter(x=>x.w!==S.w);salva7();pagina7();$('sp-t').focus()});
 $('mie-spese').addEventListener('click',()=>mostraV('spese',{fuoco:true}));
 quante7();
+/* chi arriva o ricarica direttamente su #spese deve trovare il suo elenco */
+if(location.hash==='#spese')pagina7();
 
 (async()=>{
  if(SERVER){AI=dalServer;FOTO={maxCount:3}}
