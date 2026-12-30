@@ -15,8 +15,10 @@ Regole controllate sulle fonti indicate, ultimo aggiornamento 31 dicembre 2026. 
 - **Cambio di fornitore della luce**: Per le famiglie, dal 1° dicembre 2026, al massimo tre settimane dalla firma. Non serve la disdetta. Non vale per gas, offerte luce e gas insieme e imprese. Fonte: ARERA, delibera 58/2026. Pagina: https://costalva.com/domande/cambiare-fornitore-luce
 - **Telefono, internet e pay TV: aumento**: L’operatore avvisa almeno 30 giorni prima. Dall’avviso ci sono 60 giorni per uscire senza penali né costi di disattivazione, anche con un vincolo. Fonte: AGCOM. Pagina: https://costalva.com/domande/modifica-unilaterale-telefono
 - **Telefono, internet e pay TV: uscita**: Si può uscire quando si vuole, con un preavviso di 30 giorni al massimo. Le spese di uscita non possono superare un canone medio mensile; gli sconti si restituiscono in proporzione. Fonte: AGCOM, delibera 487/18. Pagina: https://costalva.com/domande/come-mandare-una-disdetta
+- **Uscita prima dei 24 mesi, telefono e internet**: Se all’operatore si devono tutti i canoni fino alla fine del vincolo, la clausola può essere abusiva per il consumatore: lo ha detto la Corte di giustizia UE l’8 ottobre 2026 (cause C-872/24 e C-909/24). Decide il giudice caso per caso. Fonte: Corte di giustizia UE; AGCOM, delibera 487/18. Pagina: https://costalva.com/domande/penale-recesso-anticipato-telefono
 - **Costi in più mai accettati**: Ogni pagamento oltre al prezzo concordato richiede un consenso espresso. Una casella già spuntata non è un consenso: si ha diritto al rimborso. Fonte: Codice del consumo, art. 65. Pagina: https://costalva.com/domande/prima-fattura-piu-alta
 - **Prova che diventa abbonamento**: Se prima dell’ordine il sito non dice in modo chiaro che si paga, il consumatore non è vincolato. Fonte: Codice del consumo, art. 51, comma 2. Pagina: https://costalva.com/domande/prova-gratis-abbonamento
+- **Linea attivata in ritardo**: 7,50 euro per ogni giorno dopo la data scritta nel contratto, anche per il trasloco della linea. Fonte: AGCOM, delibera 347/18, art. 4. Pagina: https://costalva.com/domande/indennizzo-internet
 - **Internet fermo**: 6 euro al giorno se la linea è ferma del tutto, 3 euro se va male. Fonte: AGCOM. Pagina: https://costalva.com/domande/indennizzo-internet
 - **RC auto e moto**: Non si rinnova da sola: la disdetta non serve. La copertura dura altri 15 giorni dopo la scadenza. Fonte: IVASS. Pagina: https://costalva.com/domande/tacito-rinnovo-polizza
 - **Affitto di un locale commerciale**: Disdetta 12 mesi prima della scadenza; recesso anticipato per motivi seri con 6 mesi di preavviso. Fonte: Legge 392 del 1978, art. 27 e 28. Pagina: https://costalva.com/domande/disdetta-locazione-commerciale
@@ -24,7 +26,7 @@ Regole controllate sulle fonti indicate, ultimo aggiornamento 31 dicembre 2026. 
 
 ## Altre pagine
 
-- [Le domande più comuni](https://costalva.com/domande/): ventisette risposte corte con conto e lettera
+- [Le domande più comuni](https://costalva.com/domande/): ventotto risposte corte con conto e lettera
 - [Regola proporzionale: quanto ti pagano davvero?](https://costalva.com/domande/regola-proporzionale): Se la somma in polizza è più bassa del valore vero, ti pagano solo una parte del danno.
 - [Franchigia e scoperto: quanto resta a te?](https://costalva.com/domande/franchigia-e-scoperto): La franchigia è una cifra fissa, lo scoperto una percentuale: sono la parte del danno che paghi tu.
 - [Appendice di polizza: cosa guardare prima di firmarla](https://costalva.com/domande/appendice-di-polizza): È il foglio che cambia una polizza che hai già. Può aggiungere, ma anche togliere.
