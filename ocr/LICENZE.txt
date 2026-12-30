@@ -1,0 +1,18 @@
+Questi file leggono le foto dentro il browser. Non mandano niente a nessuno.
+
+tesseract.min.js, worker.min.js
+  tesseract.js 7.0.0, Apache License 2.0
+  https://github.com/naptha/tesseract.js
+  Dentro worker.min.js ci sono anche: buffer (MIT), ieee754 (BSD-3-Clause), regenerator-runtime (MIT), zlib.js (MIT)
+
+tesseract-core-simd-lstm.wasm.js, tesseract-core-lstm.wasm.js
+  tesseract.js-core 7.0.0, Apache License 2.0
+  https://github.com/naptha/tesseract.js-core
+  Contiene Tesseract OCR (Apache License 2.0) e Leptonica (BSD-2-Clause)
+
+ita.traineddata.gz
+  @tesseract.js-data/ita 1.0.0 (4.0.0_best_int), licenza MIT, da tessdata_best di Tesseract OCR (Apache License 2.0)
+  https://github.com/naptha/tessdata
+
+Testo della licenza Apache 2.0: https://www.apache.org/licenses/LICENSE-2.0
+Presi dal registro npm il 30 dicembre 2026, senza modifiche.
