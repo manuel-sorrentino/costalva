@@ -11,15 +11,19 @@
 
 ## Come funziona
 
-1. Incolli una bolletta o un contratto, apri un PDF, oppure scrivi quanto paghi.
+1. Fai una foto a una bolletta o a un contratto, apri un PDF, oppure scrivi quanto paghi.
 2. Costalva ti spiega cosa c'è scritto, quanto paghi in un anno e fino a quando puoi uscire.
 3. Ti prepara la lettera e tiene il conto dei giorni. La decisione resta tua.
 
-Quello che scrivi o apri resta sul tuo dispositivo. I prezzi vengono da pagine ufficiali, con la fonte accanto. Nessun fornitore paga per comparire. Non è un parere legale.
+Quello che scrivi, apri o fotografi resta sul tuo dispositivo. I prezzi vengono da pagine ufficiali, con la fonte accanto. Nessun fornitore paga per comparire. Non è un parere legale.
 
 ## In English
 
-Costalva explains bills, contracts and insurance policies in plain Italian. It tells you whether you are paying too much, and the last day to get out. It works in Italy, for households and small businesses. It is free and needs no sign-up.
+Costalva explains bills, contracts and insurance policies in plain Italian. It tells you whether you are paying too much, and the last day to get out. It works in Italy, for households and small businesses. It is free and needs no sign-up. [Read this in English](https://costalva.com/en): it counts your last day to cancel and writes the letter in Italian.
+
+## Programmi di altri
+
+Le foto le legge [Tesseract.js](https://github.com/naptha/tesseract.js) (Apache 2.0) e i PDF li apre [PDF.js](https://github.com/mozilla/pdf.js) (Apache 2.0). Le licenze sono nelle cartelle `ocr` e `pdf`.
 
 ---
 

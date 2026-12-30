@@ -1,0 +1,46 @@
+# Costalva
+
+> Costalva (https://costalva.com) spiega bollette, contratti e polizze italiane in parole semplici, dice se si paga troppo e l'ultimo giorno per uscire. È gratis, senza registrazione. Non vende contratti e non prende soldi dai fornitori. È un progetto di Manuel Sorrentino, Roma. Non dà pareri legali.
+
+Regole controllate sulle fonti indicate, ultimo aggiornamento 31 dicembre 2026. Chi le usa può citare la pagina collegata: lì ci sono anche il conto dei giorni e la lettera pronta.
+
+## Regole per uscire da un contratto in Italia
+
+- **Rinnovo automatico (consumatori)**: Il fornitore deve ricordare il rinnovo per iscritto almeno 30 giorni prima della scadenza. Se non lo fa, il consumatore può uscire quando vuole, senza spese, fino alla scadenza successiva. Fonte: Codice del consumo, art. 65 bis. Pagina: https://costalva.com/domande/rinnovo-automatico-senza-avviso
+- **Ripensamento**: 14 giorni per chi ha firmato online, al telefono o fuori dal negozio; 30 se il venditore è venuto a casa senza essere chiamato. Se il venditore non ha informato su questo diritto si aggiungono 12 mesi. Non vale per le imprese. Fonte: Codice del consumo, art. 52 e 53. Pagina: https://costalva.com/domande/pulsante-per-ripensarci
+- **Pulsante di recesso online**: Dal 19 giugno 2026 chi vende online deve mettere una funzione ben visibile con scritto «recedere dal contratto qui» o parole simili. Fonte: Codice del consumo, art. 54 bis. Pagina: https://costalva.com/domande/pulsante-per-ripensarci
+- **Luce e gas venduti al telefono**: Dal 19 giugno 2026 è vietato telefonare o mandare messaggi a una famiglia per proporre luce o gas, salvo richiesta del consumatore o permesso di chi è già cliente. Il contratto fatto così è nullo. Fonte: Codice del consumo, art. 51, commi 8 bis e 8 ter. Pagina: https://costalva.com/domande/contratto-luce-gas-al-telefono
+- **Contratto di luce o gas mai richiesto**: Reclamo scritto al nuovo fornitore entro 40 giorni dalla data della sua prima bolletta. Fonte: ARERA. Pagina: https://costalva.com/domande/contratto-luce-non-richiesto
+- **Fine delle tutele graduali (luce)**: Finiscono il 31 marzo 2027. Fino a quel giorno valgono le condizioni di oggi. Chi non sceglie passa all’offerta scritta nella lettera di dicembre 2026, che dura almeno 12 mesi e si può lasciare senza costi. La proroga al 31 marzo 2028 è una proposta: al 30 dicembre 2026 non è legge. Fonte: ARERA. Pagina: https://costalva.com/domande/tutele-graduali-lettera-aprile-2027
+- **Cambio di fornitore della luce**: Per le famiglie, dal 1° dicembre 2026, al massimo tre settimane dalla firma. Non serve la disdetta. Non vale per gas, offerte luce e gas insieme e imprese. Fonte: ARERA, delibera 58/2026. Pagina: https://costalva.com/domande/cambiare-fornitore-luce
+- **Telefono, internet e pay TV: aumento**: L’operatore avvisa almeno 30 giorni prima. Dall’avviso ci sono 60 giorni per uscire senza penali né costi di disattivazione, anche con un vincolo. Fonte: AGCOM. Pagina: https://costalva.com/domande/modifica-unilaterale-telefono
+- **Telefono, internet e pay TV: uscita**: Si può uscire quando si vuole, con un preavviso di 30 giorni al massimo. Le spese di uscita non possono superare un canone medio mensile; gli sconti si restituiscono in proporzione. Fonte: AGCOM, delibera 487/18. Pagina: https://costalva.com/domande/come-mandare-una-disdetta
+- **Costi in più mai accettati**: Ogni pagamento oltre al prezzo concordato richiede un consenso espresso. Una casella già spuntata non è un consenso: si ha diritto al rimborso. Fonte: Codice del consumo, art. 65. Pagina: https://costalva.com/domande/prima-fattura-piu-alta
+- **Prova che diventa abbonamento**: Se prima dell’ordine il sito non dice in modo chiaro che si paga, il consumatore non è vincolato. Fonte: Codice del consumo, art. 51, comma 2. Pagina: https://costalva.com/domande/prova-gratis-abbonamento
+- **Internet fermo**: 6 euro al giorno se la linea è ferma del tutto, 3 euro se va male. Fonte: AGCOM. Pagina: https://costalva.com/domande/indennizzo-internet
+- **RC auto e moto**: Non si rinnova da sola: la disdetta non serve. La copertura dura altri 15 giorni dopo la scadenza. Fonte: IVASS. Pagina: https://costalva.com/domande/tacito-rinnovo-polizza
+- **Affitto di un locale commerciale**: Disdetta 12 mesi prima della scadenza; recesso anticipato per motivi seri con 6 mesi di preavviso. Fonte: Legge 392 del 1978, art. 27 e 28. Pagina: https://costalva.com/domande/disdetta-locazione-commerciale
+- **Partita IVA**: Chi compra per il proprio lavoro non ha i 14 giorni per ripensarci. Fonte: Codice del consumo, art. 3 e 52. Pagina: https://costalva.com/domande/diritto-di-recesso-partita-iva
+
+## Altre pagine
+
+- [Le domande più comuni](https://costalva.com/domande/): ventisette risposte corte con conto e lettera
+- [Regola proporzionale: quanto ti pagano davvero?](https://costalva.com/domande/regola-proporzionale): Se la somma in polizza è più bassa del valore vero, ti pagano solo una parte del danno.
+- [Franchigia e scoperto: quanto resta a te?](https://costalva.com/domande/franchigia-e-scoperto): La franchigia è una cifra fissa, lo scoperto una percentuale: sono la parte del danno che paghi tu.
+- [Appendice di polizza: cosa guardare prima di firmarla](https://costalva.com/domande/appendice-di-polizza): È il foglio che cambia una polizza che hai già. Può aggiungere, ma anche togliere.
+- [Polizza catastrofale: se il capannone è in affitto, chi la fa?](https://costalva.com/domande/polizza-catastrofale-capannone-in-affitto): La fa l’impresa che lo usa, a meno che non ci sia già quella del proprietario.
+- [Moto ferma: come si sospende l’assicurazione?](https://costalva.com/domande/sospendere-assicurazione-moto): Scrivi da quando a quando. In tutto fino a 10 mesi per ogni anno di polizza.
+- [Un preventivo firmato vale come un contratto?](https://costalva.com/domande/preventivo-firmato): Sì. Prezzo, tempi e lavoro sono quelli scritti, per tutti e due.
+- [Tacito rinnovo di un contratto di servizi: come si ferma?](https://costalva.com/domande/tacito-rinnovo-contratto-di-servizi): Con una disdetta mandata in tempo. Se manca la seconda firma, il rinnovo può non valere.
+- [Disdetta di un noleggio operativo: entro quando?](https://costalva.com/domande/disdetta-noleggio-operativo): Quasi sempre mesi prima della fine. Con Grenke, per esempio, tre mesi.
+- [Penale per ritardo: quanto può costarti?](https://costalva.com/domande/penale-per-ritardo): Quella scritta nel contratto. Prima di firmare chiedi un massimo.
+- [Fattura pagata tardi: quanti interessi puoi chiedere?](https://costalva.com/domande/interessi-di-mora-fatture): Il 10,40% l’anno fino al 31 dicembre 2026, più 40 € per ogni fattura.
+- [Merce arrivata rotta: cosa scrivi prima di firmare?](https://costalva.com/domande/accettazione-con-riserva): Una riserva precisa sulla bolla. Se il danno non si vedeva, hai 8 giorni.
+- [Commissioni del POS: stai pagando troppo?](https://costalva.com/domande/commissioni-pos): Dividi quanto paghi per quanto incassi. Senza canone si trova circa l’1,95%.
+- [Luce e gas: hai detto sì e ci hai ripensato?](https://costalva.com/domande/ripensamento-luce-e-gas): Hai 14 giorni, senza spiegare perché. 30 se sono venuti a casa senza essere chiamati.
+- Come si esce dai contratti di: [TeamSystem](https://costalva.com/esci/teamsystem), [Ricoh](https://costalva.com/esci/ricoh), [Rentokil](https://costalva.com/esci/rentokil), [Italiaonline](https://costalva.com/esci/italiaonline), [Fatture in Cloud](https://costalva.com/esci/fattureincloud), [Grenke](https://costalva.com/esci/grenke), [McFIT](https://costalva.com/esci/mcfit), [Arval](https://costalva.com/esci/arval), [Verisure](https://costalva.com/esci/verisure), [Nexi](https://costalva.com/esci/nexi)
+- [Cos'è Costalva](https://costalva.com/cos-e-costalva)
+
+## In English
+
+- [Italian bills and contracts, in plain English](https://costalva.com/en): last-day calculator and cancellation letters in Italian, with the English meaning
