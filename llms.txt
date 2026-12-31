@@ -23,11 +23,13 @@ Regole controllate sulle fonti indicate, ultimo aggiornamento 31 dicembre 2026. 
 - **Internet fermo**: 6 euro al giorno se la linea è ferma del tutto, 3 euro se va male. Fonte: AGCOM. Pagina: https://costalva.com/domande/indennizzo-internet
 - **RC auto e moto**: Non si rinnova da sola: la disdetta non serve. La copertura dura altri 15 giorni dopo la scadenza. Fonte: IVASS. Pagina: https://costalva.com/domande/tacito-rinnovo-polizza
 - **Affitto di un locale commerciale**: Disdetta 12 mesi prima della scadenza; recesso anticipato per motivi seri con 6 mesi di preavviso. Fonte: Legge 392 del 1978, art. 27 e 28. Pagina: https://costalva.com/domande/disdetta-locazione-commerciale
+- **Canone speciale RAI (B&B, affitti brevi, negozi, uffici)**: Per la TV messa a disposizione di ospiti o clienti serve il canone speciale, diverso da quello in bolletta. Si paga alla RAI entro il 31 gennaio, o a rate. Nel 2026: 203,70 euro con un solo televisore, 407,35 euro per affittacamere e uffici con più televisori. La RAI lo chiede anche a chi affitta senza partita IVA; ANBBA non è d’accordo. Fonte: FISCOeTASSE, Informazione Fiscale, ANBBA. Pagina: https://costalva.com/domande/canone-rai-affitti-brevi-b-and-b
+- **Contratto di manutenzione dell’ascensore**: La manutenzione è obbligatoria: prima si trova la ditta nuova, poi si manda la disdetta nei tempi scritti nel contratto. Il 10 novembre 2026 il Tribunale di Trani ha ritenuto non valido un preavviso di sei mesi per un condominio, e valida la penale per uscire prima. Fonte: DPR 162 del 1999; Tribunale di Trani n. 1315/2026. Pagina: https://costalva.com/domande/disdetta-contratto-ascensore-condominio
 - **Partita IVA**: Chi compra per il proprio lavoro non ha i 14 giorni per ripensarci. Fonte: Codice del consumo, art. 3 e 52. Pagina: https://costalva.com/domande/diritto-di-recesso-partita-iva
 
 ## Altre pagine
 
-- [Le domande più comuni](https://costalva.com/domande/): ventinove risposte corte con conto e lettera
+- [Le domande più comuni](https://costalva.com/domande/): trentuno risposte corte con conto e lettera
 - [Regola proporzionale: quanto ti pagano davvero?](https://costalva.com/domande/regola-proporzionale): Se la somma in polizza è più bassa del valore vero, ti pagano solo una parte del danno.
 - [Franchigia e scoperto: quanto resta a te?](https://costalva.com/domande/franchigia-e-scoperto): La franchigia è una cifra fissa, lo scoperto una percentuale: sono la parte del danno che paghi tu.
 - [Appendice di polizza: cosa guardare prima di firmarla](https://costalva.com/domande/appendice-di-polizza): È il foglio che cambia una polizza che hai già. Può aggiungere, ma anche togliere.
@@ -41,7 +43,7 @@ Regole controllate sulle fonti indicate, ultimo aggiornamento 31 dicembre 2026. 
 - [Merce arrivata rotta: cosa scrivi prima di firmare?](https://costalva.com/domande/accettazione-con-riserva): Una riserva precisa sulla bolla. Se il danno non si vedeva, hai 8 giorni.
 - [Commissioni del POS: stai pagando troppo?](https://costalva.com/domande/commissioni-pos): Dividi quanto paghi per quanto incassi. Senza canone si trova circa l’1,95%.
 - [Luce e gas: hai detto sì e ci hai ripensato?](https://costalva.com/domande/ripensamento-luce-e-gas): Hai 14 giorni, senza spiegare perché. 30 se sono venuti a casa senza essere chiamati.
-- Come si esce dai contratti di: [TeamSystem](https://costalva.com/esci/teamsystem), [Ricoh](https://costalva.com/esci/ricoh), [Rentokil](https://costalva.com/esci/rentokil), [Italiaonline](https://costalva.com/esci/italiaonline), [Fatture in Cloud](https://costalva.com/esci/fattureincloud), [Grenke](https://costalva.com/esci/grenke), [McFIT](https://costalva.com/esci/mcfit), [Arval](https://costalva.com/esci/arval), [Verisure](https://costalva.com/esci/verisure), [Nexi](https://costalva.com/esci/nexi)
+- Come si esce dai contratti di: [TeamSystem](https://costalva.com/esci/teamsystem), [Ricoh](https://costalva.com/esci/ricoh), [Rentokil](https://costalva.com/esci/rentokil), [Italiaonline](https://costalva.com/esci/italiaonline), [Fatture in Cloud](https://costalva.com/esci/fattureincloud), [Grenke](https://costalva.com/esci/grenke), [McFIT](https://costalva.com/esci/mcfit), [Arval](https://costalva.com/esci/arval), [Verisure](https://costalva.com/esci/verisure), [Nexi](https://costalva.com/esci/nexi), [Amenitiz](https://costalva.com/esci/amenitiz), [KONE](https://costalva.com/esci/kone), [Octorate](https://costalva.com/esci/octorate), [Smoobu](https://costalva.com/esci/smoobu), [Lodgify](https://costalva.com/esci/lodgify)
 - [Cos'è Costalva](https://costalva.com/cos-e-costalva)
 
 ## In English

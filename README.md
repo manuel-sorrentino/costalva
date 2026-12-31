@@ -7,7 +7,7 @@
 - [Prova Costalva](https://costalva.com): gratis, senza registrarsi
 - [Cos'è Costalva](https://costalva.com/cos-e-costalva): cosa fa, cosa non fa, chi c'è dietro
 - [Le domande più comuni](https://costalva.com/domande/) su contratti, polizze e bollette
-- [Come si esce da un contratto](https://costalva.com/#contratti): dieci contratti pubblici, letti uno per uno
+- [Come si esce da un contratto](https://costalva.com/#contratti): quindici contratti pubblici, letti uno per uno
 
 ## Come funziona
 
