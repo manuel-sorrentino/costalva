@@ -21,6 +21,10 @@ Quello che scrivi, apri o fotografi resta sul tuo dispositivo. I prezzi vengono 
 
 Costalva explains bills, contracts and insurance policies in plain Italian. It tells you whether you are paying too much, and the last day to get out. It works in Italy, for households and small businesses. It is free and needs no sign-up. [Read this in English](https://costalva.com/en): it counts your last day to cancel and writes the letter in Italian.
 
+## Il codice
+
+`index.html` è la pagina, `app.js` è l’agente, `domande/` le risposte corte, `esci/` i contratti già letti, `ocr/` il lettore delle foto, `offerte.json` i prezzi di luce e gas.
+
 ## Programmi di altri
 
 Le foto le legge [Tesseract.js](https://github.com/naptha/tesseract.js) (Apache 2.0) e i PDF li apre [PDF.js](https://github.com/mozilla/pdf.js) (Apache 2.0). Le licenze sono nelle cartelle `ocr` e `pdf`.
